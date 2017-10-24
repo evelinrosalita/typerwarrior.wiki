@@ -2,11 +2,11 @@ Done:
 1. PKMKC
 2. Main Menu
 3. Storyline
+4. Script Type
 
 Activity:
 1. Assets Collection
 2. Mockup
-3. Script Type
 
 Todolist:
 1. Scene Storyline
